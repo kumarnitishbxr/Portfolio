@@ -27,10 +27,10 @@ export default function ProjectCard({ project }) {
         <Link to={`/projects/${project.slug}`} className="inline-flex items-center gap-2 text-sm font-semibold text-accent-cyan">
           View case study <FiArrowUpRight />
         </Link>
-        <a href="#" className="inline-flex items-center gap-2 text-sm text-white/60 transition hover:text-white">
+        {/* <a href="https://github.com/kumarnitishbxr/ai" className="inline-flex items-center gap-2 text-sm text-white/60 transition hover:text-white">
           <FiGithub />
           Repo
-        </a>
+        </a> */}
       </div>
     </GlassCard>
   );

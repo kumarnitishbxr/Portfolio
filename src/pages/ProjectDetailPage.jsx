@@ -99,7 +99,7 @@ export default function ProjectDetailPage() {
                     <FiExternalLink />
                     Live demo
                   </a>
-                  <a href="#" className="inline-flex items-center gap-2 text-white/60 transition hover:text-white">
+                  <a href="https://github.com/kumarnitishbxr/TIC-Invetable" className="inline-flex items-center gap-2 text-white/60 transition hover:text-white">
                     <FiGithub />
                     GitHub
                   </a>

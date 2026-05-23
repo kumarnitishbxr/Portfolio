@@ -24,7 +24,7 @@ export const profile = {
   email: "kumarnitishbxr07@gmail.com",
   location: "Bhopal, India",
   availability: "Open to internships, full-time roles, and product collaborations",
-  resumeUrl: "#",
+  resumeUrl: "https://drive.google.com/file/d/1pulLiN3RCWYrKSpNHS47BBPLfWkgDuYe/view?usp=share_link",
   heroBlurb:
     "I design systems, interfaces, and AI experiences that turn curiosity into products people remember.",
   socialLinks: [
@@ -159,20 +159,48 @@ export const projects = [
     image: "AI / Product"
   },
   {
-    slug: "pulse-hackathon-platform",
-    title: "Pulse Hackathon Platform",
-    category: "Hackathon Projects",
-    headline: "A competition-focused collaboration dashboard built under intense timelines.",
-    problem: "Teams need a single place to manage tasks, pitches, prototypes, and momentum during short competitions.",
-    solution: "Built a streamlined platform that keeps communication, task ownership, and demo readiness visible in one UI.",
-    features: ["Team dashboard", "Milestone tracker", "Pitch checklist", "Submission readiness panel"],
-    tech: ["React", "Tailwind", "Firebase"],
-    architecture: "Client-driven frontend with real-time persistence and modular dashboard widgets.",
-    challenge: "Designing clarity under time pressure without bloating the user flow.",
-    learning: "Speed matters, but information hierarchy matters more when users are stressed.",
-    impact: "Improved demo coordination and helped teams stay aligned late into the event.",
-    image: "Hackathon / Team"
-  },
+  slug: "karigar",
+  title: "Karigar",
+  category: "Hackathon Projects",
+  headline: "A smart platform connecting users with trusted local workers and skilled professionals.",
+
+  problem:
+    "People often struggle to find reliable electricians, plumbers, carpenters, and other skilled workers quickly in their local area.",
+
+  solution:
+    "Built a service-booking platform that helps users discover, connect, and hire verified local workers through a simple and responsive interface.",
+
+  features: [
+    "Worker listing & profiles",
+    "Service booking system",
+    "Location-based search",
+    "Responsive modern UI",
+    "Authentication & user management",
+    "Real-time service status"
+  ],
+
+  tech: [
+    "React",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "MongoDB"
+  ],
+
+  architecture:
+    "Full-stack MERN architecture with modular frontend components, REST APIs, and cloud-based data management.",
+
+  challenge:
+    "Creating a smooth user experience while managing dynamic worker data, authentication, and responsive performance.",
+
+  learning:
+    "Learned how to design scalable full-stack applications, optimize frontend responsiveness, and manage real-world service workflows.",
+
+  impact:
+    "Simplified the process of finding skilled workers and created a bridge between local service providers and customers.",
+
+  image: "Karigar Platform / Skilled Workers"
+},
   {
     slug: "memoir-journey-engine",
     title: "Memoir Journey Engine",
@@ -191,9 +219,80 @@ export const projects = [
 ];
 
 export const certifications = [
-  { title: "Generative AI Fundamentals", issuer: "Google / Coursera", date: "2024", skills: ["LLMs", "Prompting", "AI Workflows"], link: "#" },
-  { title: "Full Stack Web Development", issuer: "Udemy", date: "2023", skills: ["React", "Node.js", "MongoDB"], link: "#" },
-  { title: "Cloud Foundations", issuer: "AWS Academy", date: "2024", skills: ["Cloud Basics", "Deployment", "Security"], link: "#" }
+  {
+    publicId: "https://res.cloudinary.com/dkkabokz3/image/upload/v1779507979/92ea2937-577e-4c9e-b0d1-1f2458c2d108_dxqwjv.jpg"
+  },
+  {
+    publicId: "https://res.cloudinary.com/dkkabokz3/image/upload/v1779507978/060b2ef0-afec-4d3d-967e-6027c4a64b97_ey9dza.jpg"
+  },
+  {
+    publicId: "https://res.cloudinary.com/dkkabokz3/image/upload/v1779510917/WhatsApp_Image_2026-05-23_at_10.01.16_1_qdw3uj.jpg"
+  },
+  {
+    publicId: "https://res.cloudinary.com/dkkabokz3/image/upload/v1779509716/WhatsApp_Image_2026-05-23_at_09.44.29_1_wnnaoh.jpg"
+  },
+  {
+    publicId: "https://res.cloudinary.com/dkkabokz3/image/upload/v1779509717/WhatsApp_Image_2026-05-23_at_09.44.30_ezdzy3.jpg"
+  },
+  {
+    publicId: "https://res.cloudinary.com/dkkabokz3/image/upload/v1779509717/WhatsApp_Image_2026-05-23_at_09.44.29_s9opcn.jpg"
+  },
+  {
+    publicId: "https://res.cloudinary.com/dkkabokz3/image/upload/v1779510003/WhatsApp_Image_2026-05-23_at_09.47.34_tkhlya.jpg"
+  },
+  {
+    publicId: "https://res.cloudinary.com/dkkabokz3/image/upload/v1779510002/WhatsApp_Image_2026-05-23_at_09.46.55_sdsajf.jpg"
+  },
+  {
+    publicId: "https://res.cloudinary.com/dkkabokz3/image/upload/v1779510918/WhatsApp_Image_2026-05-23_at_10.01.16_avsn5d.jpg"
+  },
+  {
+    publicId: "https://res.cloudinary.com/dkkabokz3/image/upload/v1779510919/WhatsApp_Image_2026-05-23_at_10.01.17_1_cxafvb.jpg"
+  },
+  {
+    publicId: "https://res.cloudinary.com/dkkabokz3/image/upload/v1779510919/WhatsApp_Image_2026-05-23_at_10.01.17_iyo9kg.jpg"
+  },
+  {
+    publicId: "https://res.cloudinary.com/dkkabokz3/image/upload/v1779510921/WhatsApp_Image_2026-05-23_at_10.01.18_1_hqtg9p.jpg"
+  },
+  {
+    publicId: "https://res.cloudinary.com/dkkabokz3/image/upload/v1779510923/WhatsApp_Image_2026-05-23_at_10.01.18_2_jhnvec.jpg"
+  },
+  {
+    publicId: "https://res.cloudinary.com/dkkabokz3/image/upload/v1779510924/WhatsApp_Image_2026-05-23_at_10.01.18_otgct6.jpg"
+  },
+  // {
+  //   title: "SQL and Database Systems",
+  //   issuer: "NPTEL",
+  //   date: "2024",
+  //   skills: ["SQL", "MySQL", "DBMS"],
+  //   link: "#",
+  //   publicId: "portfolio/certifications/sql-database-systems"
+  // },
+  // {
+  //   title: "Open Source Contribution Bootcamp",
+  //   issuer: "GirlScript / Community",
+  //   date: "2025",
+  //   skills: ["Open Source", "Collaboration", "Git"],
+  //   link: "#",
+  //   publicId: "portfolio/certifications/open-source-bootcamp"
+  // },
+  // {
+  //   title: "Firebase App Development",
+  //   issuer: "Google",
+  //   date: "2024",
+  //   skills: ["Firebase", "Authentication", "Realtime Data"],
+  //   link: "#",
+  //   publicId: "portfolio/certifications/firebase-app-development"
+  // },
+  // {
+  //   title: "Problem Solving Certificate",
+  //   issuer: "HackerRank",
+  //   date: "2025",
+  //   skills: ["Problem Solving", "Algorithms", "Coding"],
+  //   link: "#",
+  //   publicId: "portfolio/certifications/problem-solving-certificate"
+  // }
 ];
 
 export const achievements = [
@@ -210,7 +309,7 @@ export const gallery = [
     publicId: "https://res.cloudinary.com/dkkabokz3/image/upload/v1779448131/WhatsApp_Image_2026-05-22_at_16.37.28_xv1dwp.jpg"
   },
   {
-    title: "Team Energy",
+    title: "Team Energy (At NIT Delhi)",
     caption: "Collaborating under a ticking clock during competition season.",
     publicId: "https://res.cloudinary.com/dkkabokz3/image/upload/v1779434901/WhatsApp_Image_2025-11-03_at_14.46.02_txmyqi.jpg"
   },

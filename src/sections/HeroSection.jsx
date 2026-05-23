@@ -6,7 +6,7 @@ import SocialLinks from "../components/SocialLinks";
 import { profile } from "../data/portfolioData";
 import { useTypewriter } from "../hooks/useTypewriter";
 
-const heroTech = ["React", "OpenAI", "Node.js", "Three.js"];
+const heroTech = ["React", "OpenAI", "Node.js", "Express.js"];
 
 export default function HeroSection() {
   const typedRole = useTypewriter(profile.roles);
@@ -23,9 +23,9 @@ export default function HeroSection() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8 }}
-            className="mb-6 text-sm font-semibold uppercase tracking-[0.34em] text-accent-cyan/80"
+            className="mb-6 text-sm font-semibold tracking-[0.34em] text-accent-cyan/80"
           >
-            Digital Identity Platform
+            Hi I am
           </motion.p>
 
           <motion.h1
