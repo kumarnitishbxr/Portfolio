@@ -1,12 +1,12 @@
+import { lazy, Suspense } from "react";
 import { motion } from "framer-motion";
 import { FiArrowDownRight, FiDownload } from "react-icons/fi";
-import HeroCanvas from "../components/HeroCanvas";
 import MagneticButton from "../components/MagneticButton";
 import SocialLinks from "../components/SocialLinks";
 import { profile } from "../data/portfolioData";
 import { useTypewriter } from "../hooks/useTypewriter";
 
-const heroTech = ["React", "OpenAI", "Node.js", "Express.js"];
+const HeroCanvas = lazy(() => import("../components/HeroCanvas"));
 
 export default function HeroSection() {
   const typedRole = useTypewriter(profile.roles);
@@ -14,7 +14,9 @@ export default function HeroSection() {
   return (
     <section className="relative flex min-h-screen items-center overflow-hidden pt-28">
       <div className="absolute inset-0 grid-overlay opacity-40" />
-      <HeroCanvas />
+      <Suspense fallback={<div className="absolute inset-0 bg-base-950/50" />}>
+        <HeroCanvas />
+      </Suspense>
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(4,5,13,0.2),rgba(4,5,13,0.86)_72%)]" />
 
       <div className="container-shell relative z-10 grid items-center gap-12 lg:grid-cols-[1.15fr_0.85fr]">
@@ -82,37 +84,20 @@ export default function HeroSection() {
         </div>
 
         <motion.div
-          initial={{ opacity: 0, x: 40 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 1, delay: 0.15 }}
-          className="relative"
+          initial={{ opacity: 0, scale: 0.95 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.8, delay: 0.15 }}
+          className="relative mx-auto flex justify-center lg:justify-end"
         >
-          <div className="absolute inset-0 translate-x-4 translate-y-4 rounded-[36px] bg-gradient-to-br from-accent-purple/20 via-accent-blue/10 to-accent-cyan/20 blur-3xl" />
-          <div className="glass-panel relative rounded-[36px] p-6 shadow-glow">
-            <div className="relative overflow-hidden rounded-[28px] border border-white/10 bg-gradient-to-br from-white/10 via-accent-blue/10 to-accent-cyan/10 p-6">
-              <div className="absolute -right-8 top-6 h-28 w-28 rounded-full bg-accent-cyan/25 blur-3xl" />
-              <div className="absolute -left-8 bottom-0 h-24 w-24 rounded-full bg-accent-purple/30 blur-3xl" />
-              <div className="flex flex-col gap-6">
-                <div className="rounded-[24px] border border-white/10 bg-base-900/70 p-8">
-                  <div className="mx-auto aspect-square max-w-[260px] overflow-hidden rounded-[32px] border border-white/10 bg-[radial-gradient(circle_at_top,rgba(83,248,255,0.28),rgba(17,20,39,0.9)_58%)] shadow-soft">
-                    <img
-                      src={profile.image}
-                      alt={profile.name}
-                      className="h-full w-full object-cover object-center"
-                    />
-                  </div>
-                </div>
-                <div className="grid grid-cols-2 gap-4">
-                  {heroTech.map((item) => (
-                    <div
-                      key={item}
-                      className="rounded-2xl border border-white/10 bg-white/5 px-4 py-3 text-sm font-medium text-white/70"
-                    >
-                      {item}
-                    </div>
-                  ))}
-                </div>
-              </div>
+          <div className="relative w-full max-w-[320px] sm:max-w-[360px] overflow-hidden rounded-[32px] border border-white/15 bg-base-900/60 p-3 shadow-glow backdrop-blur-xl">
+            <div className="relative aspect-square w-full overflow-hidden rounded-[24px] border border-white/10 bg-base-950">
+              <img
+                src={profile.image}
+                alt={profile.name}
+                decoding="async"
+                fetchPriority="high"
+                className="h-full w-full object-cover object-top transition duration-500 hover:scale-105"
+              />
             </div>
           </div>
         </motion.div>

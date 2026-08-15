@@ -94,15 +94,27 @@ export default function ProjectDetailPage() {
                     <span className="text-white">Learning:</span> {project.learning}
                   </p>
                 </div>
-                <div className="mt-6 flex gap-4">
-                  <a href="#" className="inline-flex items-center gap-2 text-accent-cyan">
-                    <FiExternalLink />
-                    Live demo
-                  </a>
-                  <a href="https://github.com/kumarnitishbxr/TIC-Invetable" className="inline-flex items-center gap-2 text-white/60 transition hover:text-white">
-                    <FiGithub />
-                    GitHub
-                  </a>
+                <div className="mt-6 flex flex-wrap gap-4">
+                  {project.demoUrl ? (
+                    <a
+                      href={project.demoUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-2 font-semibold text-accent-cyan transition hover:underline"
+                    >
+                      <FiExternalLink /> Live demo
+                    </a>
+                  ) : null}
+                  {project.githubUrl ? (
+                    <a
+                      href={project.githubUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="inline-flex items-center gap-2 text-white/70 transition hover:text-white"
+                    >
+                      <FiGithub /> GitHub Code
+                    </a>
+                  ) : null}
                 </div>
               </GlassCard>
             </div>

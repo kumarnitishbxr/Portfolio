@@ -60,69 +60,70 @@ export default function CertificationsSection() {
         <SectionHeading
           eyebrow="Certifications"
           title="Certificates laid out like premium documents."
-          // description="They move forward one-by-one with depth and overlap, and each one opens into a clean full-view frame when selected."
+        // description="They move forward one-by-one with depth and overlap, and each one opens into a clean full-view frame when selected."
         />
 
         <div className="relative h-[500px]">
-              <button
+          <button
+            type="button"
+            onClick={showPrevious}
+            className="absolute left-2 top-1/2 z-10 inline-flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full border border-white/10 bg-base-950/75 text-white/72 backdrop-blur-xl transition hover:border-white/20 hover:text-white sm:left-4"
+            aria-label="Show previous certificate"
+          >
+            <FiChevronLeft className="text-xl" />
+          </button>
+
+          <button
+            type="button"
+            onClick={showNext}
+            className="absolute right-2 top-1/2 z-10 inline-flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full border border-white/10 bg-base-950/75 text-white/72 backdrop-blur-xl transition hover:border-white/20 hover:text-white sm:right-4"
+            aria-label="Show next certificate"
+          >
+            <FiChevronRight className="text-xl" />
+          </button>
+
+          {visibleCertificates.map(({ slot, itemIndex, item }) => {
+            const imageUrl = buildCertificateImage(item);
+            const isCenter = slot.z === 3;
+            const certTitle = `Certificate ${itemIndex + 1}`;
+
+            return (
+              <motion.button
+                key={`cert-${itemIndex}`}
                 type="button"
-                onClick={showPrevious}
-                className="absolute left-2 top-1/2 z-10 inline-flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full border border-white/10 bg-base-950/75 text-white/72 backdrop-blur-xl transition hover:border-white/20 hover:text-white sm:left-4"
-                aria-label="Show previous certificate"
+                onClick={() => setSelectedIndex(itemIndex)}
+                initial={false}
+                animate={{
+                  x: slot.x,
+                  y: slot.y,
+                  rotate: slot.rotate,
+                  scale: slot.scale,
+                  opacity: slot.opacity
+                }}
+                whileHover={{ scale: slot.scale + 0.03, y: slot.y - 6 }}
+                transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
+                className={`absolute left-1/2 top-10 w-[280px] -translate-x-1/2 origin-bottom-center overflow-hidden rounded-[28px] border bg-[linear-gradient(180deg,rgba(14,17,34,0.96),rgba(7,9,20,0.98))] text-left shadow-[0_16px_50px_rgba(0,0,0,0.45)] backdrop-blur-xl sm:w-[360px] ${
+                  isCenter ? "border-accent-cyan/50 shadow-glow" : "border-white/10"
+                }`}
+                style={{ zIndex: slot.z }}
               >
-                <FiChevronLeft className="text-xl" />
-              </button>
-
-              <button
-                type="button"
-                onClick={showNext}
-                className="absolute right-2 top-1/2 z-10 inline-flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full border border-white/10 bg-base-950/75 text-white/72 backdrop-blur-xl transition hover:border-white/20 hover:text-white sm:right-4"
-                aria-label="Show next certificate"
-              >
-                <FiChevronRight className="text-xl" />
-              </button>
-
-              {visibleCertificates.map(({ slot, itemIndex, item }) => {
-                const imageUrl = buildCertificateImage(item);
-                const isCenter = slot.z === 6;
-
-                return (
-                  <motion.button
-                    key={`${item.title}-${itemIndex}`}
-                    type="button"
-                    onClick={() => setSelectedIndex(itemIndex)}
-                    initial={false}
-                    animate={{
-                      x: slot.x,
-                      y: slot.y,
-                      rotate: slot.rotate,
-                      scale: slot.scale,
-                      opacity: slot.opacity
-                    }}
-                    whileHover={{ scale: slot.scale + 0.03, y: slot.y - 6 }}
-                    transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-                    className={`absolute left-1/2 top-10 w-[280px] -translate-x-1/2 origin-bottom-center overflow-hidden rounded-[28px] border bg-[linear-gradient(180deg,rgba(14,17,34,0.96),rgba(7,9,20,0.98))] text-left shadow-[0_16px_50px_rgba(0,0,0,0.45)] backdrop-blur-xl sm:w-[360px] ${
-                      isCenter ? "border-accent-cyan/50 shadow-glow" : "border-white/10"
-                    }`}
-                    style={{ zIndex: slot.z }}
-                  >
-                    <div className="rounded-t-[28px] border-b border-white/10 bg-gradient-to-br from-accent-blue/18 via-white/5 to-accent-cyan/10 p-4">
-                      {imageUrl ? (
-                        <img
-                          src={imageUrl}
-                          alt={item.title}
-                          loading="lazy"
-                          className="h-44 w-full rounded-[20px] border border-white/10 bg-base-950 object-cover sm:h-56"
-                        />
-                      ) : (
-                        <div className="flex h-44 w-full items-center justify-center rounded-[20px] border border-dashed border-white/20 bg-base-950 px-4 text-center text-xs text-white/45 sm:h-56">
-                          Add Cloudinary certificate image
-                        </div>
-                      )}
+                <div className="rounded-t-[28px] border-b border-white/10 bg-gradient-to-br from-accent-blue/18 via-white/5 to-accent-cyan/10 p-4">
+                  {imageUrl ? (
+                    <img
+                      src={imageUrl}
+                      alt={certTitle}
+                      loading="lazy"
+                      className="h-44 w-full rounded-[20px] border border-white/10 bg-base-950 object-cover sm:h-56"
+                    />
+                  ) : (
+                    <div className="flex h-44 w-full items-center justify-center rounded-[20px] border border-dashed border-white/20 bg-base-950 px-4 text-center text-xs text-white/45 sm:h-56">
+                      Add Cloudinary certificate image
                     </div>
-                  </motion.button>
-                );
-              })}
+                  )}
+                </div>
+              </motion.button>
+            );
+          })}
         </div>
 
         <AnimatePresence>
@@ -154,12 +155,12 @@ export default function CertificationsSection() {
                   {hasSelection ? (
                     <img
                       src={selectedImageUrl}
-                      alt={selectedCertificate.title}
+                      alt={`Certificate ${selectedIndex + 1}`}
                       className="max-h-[76vh] w-full rounded-[22px] border border-white/10 bg-base-950 object-contain"
                     />
                   ) : (
                     <div className="flex h-[60vh] items-center justify-center rounded-[22px] border border-dashed border-white/20 bg-base-950 px-6 text-center text-sm text-white/45">
-                      Add Cloudinary image for `{selectedCertificate.title}`
+                      Add Cloudinary image for Certificate {selectedIndex + 1}
                     </div>
                   )}
                 </div>

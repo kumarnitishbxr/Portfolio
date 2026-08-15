@@ -8,7 +8,7 @@ const cannedResponses = {
   "What kind of roles am I targeting?":
     "I’m strongest in AI engineering, full stack product roles, and fast-moving teams where design sensitivity matters as much as implementation quality.",
   "Which project best represents my strengths?":
-    "Aura AI Workspace best represents the blend: product thinking, AI workflows, interface design, and engineering clarity.",
+    "OmniServe (Restaurant SaaS) and StartupOps best represent the blend: product thinking, real-time architecture, interface polish, and engineering clarity.",
   "What drives my work ethic?":
     "I care about momentum. Shipping meaningful work consistently has shaped both my learning style and my confidence."
 };

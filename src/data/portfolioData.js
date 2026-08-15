@@ -9,7 +9,6 @@ import {
   FiDatabase,
   FiFeather,
   FiFlag,
-  FiGlobe,
   FiLayers,
   FiTarget,
   FiZap
@@ -18,13 +17,13 @@ import {
 export const profile = {
   name: "Nitish Kumar",
   shortName: "Nitish",
-  image:"https://res.cloudinary.com/dkkabokz3/image/upload/v1779448640/WhatsApp_Image_2025-08-08_at_21.20.53_aaw8jt.jpg",
+  image: "https://res.cloudinary.com/dkkabokz3/image/upload/v1779448640/WhatsApp_Image_2025-08-08_at_21.20.53_aaw8jt.jpg",
   title: "Building intelligent products with engineering depth and narrative clarity.",
   roles: ["AI Engineer", "Full Stack Developer", "GenAI Enthusiast", "Problem Solver", "Hackathon Builder"],
   email: "kumarnitishbxr07@gmail.com",
   location: "Bhopal, India",
   availability: "Open to internships, full-time roles, and product collaborations",
-  resumeUrl: "https://drive.google.com/file/d/1pulLiN3RCWYrKSpNHS47BBPLfWkgDuYe/view?usp=share_link",
+  resumeUrl: "https://drive.google.com/file/d/1r5qN7A9FDL55CadG3r8bMiuPNILJpg8e/view?usp=share_link",
   heroBlurb:
     "I design systems, interfaces, and AI experiences that turn curiosity into products people remember.",
   socialLinks: [
@@ -113,25 +112,25 @@ export const education = [
     institution: "IES College of Technology, Bhopal",
     degree: "Bachelor's Degree in Computer Science & Engineering",
     duration: "2023 - 2027",
-    grade: ["CGPA 8.01 / 10"," && ", "\n\nSGPA 8.67 / 10"],
-    coursework: ["Data Structures", "Operating Systems", "DBMS", "Cloud Computing", "Computer Network"],
+    grade: "CGPA 8.01 / 10 • SGPA 8.67 / 10",
+    coursework: ["Data Structures", "Operating Systems", "DBMS", "Cloud Computing", "Computer Networks"],
     achievements: ["Dean's list style performance", "Technical club participation", "Academic project showcases"]
   },
   {
     institution: "Maharshi Vishwamitra College Buxar",
-    degree: "Higher Secondary Education",
+    degree: "Higher Secondary Education (12th)",
     duration: "2021 - 2023",
-    grade: "Strong academic foundation",
+    grade: "Score: 73.8%",
     coursework: ["Mathematics", "Physics", "Chemistry", "Computer Science"],
-    achievements: ["Built early analytical mindset", "Began self-driven technical learning","I scored 73.8% in 12th"]
+    achievements: ["Built early analytical mindset", "Began self-driven technical learning"]
   },
   {
     institution: "Sri Ram Janki Saraswati Vidya Niketan Buxar",
-    degree: "Higher School",
+    degree: "High School (10th)",
     duration: "2019 - 2021",
-    grade: "Strong academic foundation",
+    grade: "Score: 83.2%",
     coursework: ["Mathematics", "Science", "Social Science", "Hindi", "English"],
-    achievements: ["I scored 83.2% in 10th"]
+    achievements: ["Academic excellence", "Foundational STEM coursework"]
   }
 ];
 
@@ -144,77 +143,130 @@ export const skills = [
 
 export const projects = [
   {
-    slug: "aura-ai-workspace",
-    title: "Aura AI Workspace",
-    category: "AI Projects",
-    headline: "A multimodal productivity space that turns prompts into structured workflows.",
-    problem: "Knowledge workers struggle to move from ideas to action across too many disconnected tools.",
-    solution: "Designed an AI workspace that combines task planning, contextual memory, summarization, and intelligent recommendations.",
-    features: ["Context-aware chat", "Document summarization", "AI action plan generator", "Workflow memory"],
-    tech: ["React", "Node.js", "OpenAI", "LangChain", "MongoDB"],
-    architecture: "React frontend, Node API layer, vector-backed retrieval flow, and modular agent orchestration.",
-    challenge: "Balancing real-time interaction quality with cost and response latency.",
-    learning: "Strong AI UX depends as much on trust, structure, and fallback states as model quality.",
-    impact: "Reduced friction between brainstorming and execution in early user trials.",
-    image: "AI / Product"
+    slug: "omniserve",
+    title: "OmniServe",
+    category: "Restaurant Management SaaS",
+    headline: "A smart Restaurant Operating System that digitizes restaurant operations from ordering to analytics.",
+    problem: "Restaurants often manage dine-in orders, kitchen workflows, inventory, customer engagement, and business analytics using multiple disconnected systems, leading to operational inefficiencies and poor customer experience.",
+    solution: "Developed FoodMesh, an enterprise-grade Restaurant Operating System that unifies QR-based ordering, kitchen operations, inventory management, customer relationship management, analytics, and multi-outlet administration into a single platform.",
+    features: [
+      "QR-based table ordering",
+      "Kitchen Display System (KDS)",
+      "Real-time order tracking",
+      "Inventory management",
+      "Customer CRM",
+      "Role-based dashboards",
+      "Multi-outlet management",
+      "Sales & business analytics",
+      "Staff management",
+      "Live notifications",
+      "Restaurant operation cockpit"
+    ],
+    tech: [
+      "React 19",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Redis",
+      "Socket.io",
+      "Redux Toolkit",
+      "Tailwind CSS",
+      "JWT",
+      "Cloudinary"
+    ],
+    architecture: "Designed with a modular SaaS architecture using React and TypeScript for the frontend, Express APIs, MongoDB, Redis caching, Socket.io for live order updates, and role-based access control supporting restaurant owners, outlet managers, kitchen staff, and administrators.",
+    challenge: "Building real-time restaurant workflows while synchronizing orders, kitchen status, inventory updates, and staff operations across multiple outlets.",
+    learning: "Gained experience in designing scalable business workflows, multi-role permission systems, real-time event handling, and enterprise-level SaaS architecture for the restaurant industry.",
+    impact: "Enables restaurants to streamline operations, reduce manual effort, improve customer experience, optimize kitchen efficiency, and make data-driven business decisions through a unified management platform.",
+    image: "Restaurant Operating System",
+    demoUrl: "https://github.com/kumarnitishbxr",
+    githubUrl: "https://github.com/kumarnitishbxr"
   },
   {
-  slug: "karigar",
-  title: "Karigar",
-  category: "Hackathon Projects",
-  headline: "A smart platform connecting users with trusted local workers and skilled professionals.",
+    slug: "karigar",
+    title: "Karigar",
+    category: "Hackathon Projects",
+    headline: "A smart platform connecting users with trusted local workers and skilled professionals.",
 
-  problem:
-    "People often struggle to find reliable electricians, plumbers, carpenters, and other skilled workers quickly in their local area.",
+    problem:
+      "People often struggle to find reliable electricians, plumbers, carpenters, and other skilled workers quickly in their local area.",
 
-  solution:
-    "Built a service-booking platform that helps users discover, connect, and hire verified local workers through a simple and responsive interface.",
+    solution:
+      "Built a service-booking platform that helps users discover, connect, and hire verified local workers through a simple and responsive interface.",
 
-  features: [
-    "Worker listing & profiles",
-    "Service booking system",
-    "Location-based search",
-    "Responsive modern UI",
-    "Authentication & user management",
-    "Real-time service status"
-  ],
+    features: [
+      "Worker listing & profiles",
+      "Service booking system",
+      "Location-based search",
+      "Responsive modern UI",
+      "Authentication & user management",
+      "Real-time service status"
+    ],
 
-  tech: [
-    "React",
-    "Tailwind CSS",
-    "Node.js",
-    "Express.js",
-    "MongoDB"
-  ],
+    tech: [
+      "React",
+      "Tailwind CSS",
+      "Node.js",
+      "Express.js",
+      "MongoDB"
+    ],
 
-  architecture:
-    "Full-stack MERN architecture with modular frontend components, REST APIs, and cloud-based data management.",
+    architecture:
+      "Full-stack MERN architecture with modular frontend components, REST APIs, and cloud-based data management.",
 
-  challenge:
-    "Creating a smooth user experience while managing dynamic worker data, authentication, and responsive performance.",
+    challenge:
+      "Creating a smooth user experience while managing dynamic worker data, authentication, and responsive performance.",
 
-  learning:
-    "Learned how to design scalable full-stack applications, optimize frontend responsiveness, and manage real-world service workflows.",
+    learning:
+      "Learned how to design scalable full-stack applications, optimize frontend responsiveness, and manage real-world service workflows.",
 
-  impact:
-    "Simplified the process of finding skilled workers and created a bridge between local service providers and customers.",
+    impact:
+      "Simplified the process of finding skilled workers and created a bridge between local service providers and customers.",
 
-  image: "Karigar Platform / Skilled Workers"
-},
+    image: "Karigar Platform / Skilled Workers",
+    demoUrl: "https://github.com/kumarnitishbxr",
+    githubUrl: "https://github.com/kumarnitishbxr"
+  },
   {
-    slug: "memoir-journey-engine",
-    title: "Memoir Journey Engine",
-    category: "Web Projects",
-    headline: "A storytelling platform that transforms milestones into cinematic timelines.",
-    problem: "Most personal websites feel static and fail to communicate the arc behind someone's growth.",
-    solution: "Created a narrative-driven portfolio format with biography layers, archival memories, and visual storytelling.",
-    features: ["Timeline engine", "Memory wall", "Expandable stories", "Responsive documentary layout"],
-    tech: ["React", "GSAP", "Framer Motion", "Three.js"],
-    architecture: "Section-based SPA with animation orchestration, reusable content models, and progressive loading.",
-    challenge: "Making the interface rich without compromising readability and performance.",
-    learning: "Storytelling on the web works best when motion supports meaning rather than distracting from it.",
-    impact: "Turned a standard portfolio into a memorable personal brand system.",
-    image: "Story / Visual"
+    slug: "startupops",
+    title: "StartupOps",
+    category: "SaaS Platform",
+    headline: "An all-in-one operating system that helps early-stage startups execute, collaborate, and scale efficiently.",
+    problem: "Early-stage founders often rely on multiple disconnected tools for project management, communication, team collaboration, idea validation, and investor readiness, resulting in poor execution and inefficient workflows.",
+    solution: "Built StartupOps, a unified SaaS platform that centralizes startup operations with role-based workspaces, project management, real-time collaboration, AI-powered insights, analytics, mentor engagement, and investor readiness tools.",
+    features: [
+      "Role-based authentication & workspace management",
+      "Project, task & milestone tracking",
+      "Real-time team chat & notifications",
+      "Team & mentor invitation via email",
+      "Idea validation & feedback system",
+      "Analytics dashboard & startup health metrics",
+      "AI-powered startup recommendations",
+      "Investor pitch generator",
+      "Document & file management",
+      "Multi-tenant architecture"
+    ],
+    tech: [
+      "React 19",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Socket.io",
+      "Redux Toolkit",
+      "Tailwind CSS",
+      "JWT",
+      "Redis",
+      "Cloudinary"
+    ],
+    architecture: "Built using a multi-tenant architecture with a React frontend, Express REST APIs, MongoDB for data storage, Redis for caching, Socket.io for real-time communication, and modular services following repository and controller patterns.",
+    challenge: "Designing scalable role-based access control, real-time collaboration, workspace isolation, and seamless communication while maintaining an intuitive user experience.",
+    learning: "Learned how to architect enterprise SaaS applications, implement multi-tenant systems, manage real-time events, and build scalable frontend-backend communication.",
+    impact: "Provides startups with a centralized digital workspace to streamline execution, improve collaboration, enhance productivity, and accelerate business growth.",
+    image: "Startup SaaS Platform",
+    demoUrl: "https://github.com/kumarnitishbxr",
+    githubUrl: "https://github.com/kumarnitishbxr"
   }
 ];
 
@@ -260,39 +312,7 @@ export const certifications = [
   },
   {
     publicId: "https://res.cloudinary.com/dkkabokz3/image/upload/v1779510924/WhatsApp_Image_2026-05-23_at_10.01.18_otgct6.jpg"
-  },
-  // {
-  //   title: "SQL and Database Systems",
-  //   issuer: "NPTEL",
-  //   date: "2024",
-  //   skills: ["SQL", "MySQL", "DBMS"],
-  //   link: "#",
-  //   publicId: "portfolio/certifications/sql-database-systems"
-  // },
-  // {
-  //   title: "Open Source Contribution Bootcamp",
-  //   issuer: "GirlScript / Community",
-  //   date: "2025",
-  //   skills: ["Open Source", "Collaboration", "Git"],
-  //   link: "#",
-  //   publicId: "portfolio/certifications/open-source-bootcamp"
-  // },
-  // {
-  //   title: "Firebase App Development",
-  //   issuer: "Google",
-  //   date: "2024",
-  //   skills: ["Firebase", "Authentication", "Realtime Data"],
-  //   link: "#",
-  //   publicId: "portfolio/certifications/firebase-app-development"
-  // },
-  // {
-  //   title: "Problem Solving Certificate",
-  //   issuer: "HackerRank",
-  //   date: "2025",
-  //   skills: ["Problem Solving", "Algorithms", "Coding"],
-  //   link: "#",
-  //   publicId: "portfolio/certifications/problem-solving-certificate"
-  // }
+  }
 ];
 
 export const achievements = [

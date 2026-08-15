@@ -23,14 +23,20 @@ export default function ProjectCard({ project }) {
           </span>
         ))}
       </div>
-      <div className="mt-6 flex items-center gap-4">
-        <Link to={`/projects/${project.slug}`} className="inline-flex items-center gap-2 text-sm font-semibold text-accent-cyan">
+      <div className="mt-6 flex items-center justify-between gap-4">
+        <Link to={`/projects/${project.slug}`} className="inline-flex items-center gap-2 text-sm font-semibold text-accent-cyan transition hover:underline">
           View case study <FiArrowUpRight />
         </Link>
-        {/* <a href="https://github.com/kumarnitishbxr/ai" className="inline-flex items-center gap-2 text-sm text-white/60 transition hover:text-white">
-          <FiGithub />
-          Repo
-        </a> */}
+        {project.githubUrl ? (
+          <a
+            href={project.githubUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-1.5 text-xs text-white/60 transition hover:text-white"
+          >
+            <FiGithub /> Repo
+          </a>
+        ) : null}
       </div>
     </GlassCard>
   );
